@@ -45,3 +45,20 @@
 - Some classes contain typed or low-quality samples.
 - Brand-to-generic mapping: 18 drugs verified so far (see drug_lexicon.csv); not pharmacist-reviewed.
 - RxHandBD has not been audited yet.
+
+## Step 2.4: Label harmonization
+- `drug_lexicon.csv`: 88 brand words mapped to 18 generic drugs (DDInter names).
+- Sources: BD dataset labels, generic names, and web checks on Medex, ePharma and Square Pharma
+  (Nexe, Voltalin, Emistat, Anadol). No pharmacist review.
+- Vitamin B + Zinc brand: not in DDInter (kept in the dataset, no interaction lookup).
+- Interactions are evaluated at generic level.
+
+## Step 2.5: Splits
+- Plain drug name (`DRUG`) created from `GENERIC_NAME`, so every form of a drug shares one name.
+- Held-out (unseen) drugs, seed 42: ketoconazole (6 brands) and clonazepam (4 brands).
+  10 brand classes, 547 images. Used only to test abstention; never used for training.
+- Seen set: 68 brand classes. Train 2,574 / Validation 609 / Test 617.
+- 5-fold stratified split (seed 42) on seen Train + Validation: 637, 637, 637, 636, 636 images.
+- Files in `splits_heldout/`: seen_train, seen_val, seen_test, unseen_all, folds_5.
+- Rule: nothing is tuned on the test split.
+- Limitation: only 2 drugs are held out, so the unseen-drug result is exploratory.
