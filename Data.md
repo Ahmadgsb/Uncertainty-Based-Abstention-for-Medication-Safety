@@ -83,3 +83,4 @@
   (target 1%), ECE 0.012 -> 0.074, AUROC 0.944 -> 0.854.
   Abstention rises with degradation (6.2% -> 56%) but the clean-image threshold does not stay safe
   under severe blur. File: results/robustness_cx75.csv.
+  Environment: Kaggle, Python 3.13, GPU T4
