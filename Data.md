@@ -76,3 +76,10 @@
 - Main results use the original labels. Sensitivity analysis excluding those 2 images:
   wrong-drug words 28 of 690 -> 26 of 688, caught by abstention 71% -> 77%, AUROC 0.944 -> 0.974.
 - The 200-image check of the training split found 0 errors, so the full noise rate is unknown.
+
+- Robustness (5-model ensemble, temperature and threshold fixed from clean validation; test images perturbed):
+  contrast and JPEG compression have small effects (error 4-10%). Blur is the weak point:
+  error 5.1% / 17.7% / 40.3% at levels 1 / 2 / 3, error among answered words 1.6% / 3.3% / 7.3%
+  (target 1%), ECE 0.012 -> 0.074, AUROC 0.944 -> 0.854.
+  Abstention rises with degradation (6.2% -> 56%) but the clean-image threshold does not stay safe
+  under severe blur. File: results/robustness_cx75.csv.
