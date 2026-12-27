@@ -84,3 +84,4 @@
   Abstention rises with degradation (6.2% -> 56%) but the clean-image threshold does not stay safe
   under severe blur. File: results/robustness_cx75.csv.
   Environment: Kaggle, Python 3.13, GPU T4
+  ddi_pairs_verified_drugs.csv is derived from DDInter 2.0 and is shared under CC BY-NC-SA 4.0.
