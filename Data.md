@@ -85,3 +85,5 @@
   under severe blur. File: results/robustness_cx75.csv.
   Environment: Kaggle, Python 3.13, GPU T4
   ddi_pairs_verified_drugs.csv is derived from DDInter 2.0 and is shared under CC BY-NC-SA 4.0.
+
+  The DDInter 2.0 files used here (eight ATC-category files from ddinter2.scbdd.com, downloaded December 2026) contain 222,383 rows, 160,235 unique drug pairs and 1,939 drugs, fewer than the totals reported in the DDInter 2.0 paper (2,310 drugs, 302,516 records). Some true interactions may therefore be missing, and "No record" does not mean no interaction.
