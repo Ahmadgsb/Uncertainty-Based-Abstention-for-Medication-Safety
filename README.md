@@ -73,6 +73,7 @@ early stopping on validation macro-F1. Final system: 5-model ensemble with tempe
 - Small test set, so intervals are wide. Synthetic prescriptions, not real ones.
 - "No record" in DDInter does not mean safe, and "Unknown" severity is an interaction without a level.
 - Only 2 drugs are held out, so the unseen-drug result is exploratory.
+The DDInter 2.0 files used here (eight ATC-category files from ddinter2.scbdd.com, downloaded December 2026) contain 222,383 rows, 160,235 unique drug pairs and 1,939 drugs, fewer than the totals reported in the DDInter 2.0 paper (2,310 drugs, 302,516 records). Some true interactions may therefore be missing, and "No record" does not mean no interaction.
 
 ## Repository layout
 `notebooks/` (02 to 06, run in order), `results/` (CSV tables), `splits/` (drug lexicon, DDI pair
